@@ -2,15 +2,15 @@
     "homepage": "https://www.haijin-boys.com/",
     "description": "Simple text editor",
     "license": "Freeware",
-    "version": "3.8.9",
+    "version": "3.8.10",
     "architecture": {
         "32bit": {
-            "url": "https://www.haijin-boys.com/download/Mery-3.8.9.zip",
-            "hash": "1f71ed88d491915ac068c62cd42ed170aa027badc520e5355b04a5a542093376"
+            "url": "https://www.haijin-boys.com/download/Mery-3.8.10.zip",
+            "hash": "fa28165ebdb8c4ae570354da5d24ff301cfa514a53b7c04d76e84a6bda3d5694"
         },
         "64bit": {
-            "url": "https://www.haijin-boys.com/download/Mery-x64-3.8.9.zip",
-            "hash": "498594e926600bb12336d28857e107055728c469aaa8361290bfb1bf4cdcd9ef"
+            "url": "https://www.haijin-boys.com/download/Mery-x64-3.8.10.zip",
+            "hash": "c0139485fe533088eada2ece124df91532484c68d92766d68441d2cf7ba9848a"
         }
     },
     "extract_dir": "Mery",
