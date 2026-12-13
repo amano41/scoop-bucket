@@ -34,6 +34,6 @@
         "github": "https://github.com/crftwr/keyhac"
     },
     "autoupdate": {
-        "url": "https://github.com/crftwr/keyhac/releases/download/v$version/Keyhac-$version-win64.zip"
+        "url": "https://github.com/crftwr/keyhac/releases/download/v$version/Keyhac-$version-win-x64.zip"
     }
 }
