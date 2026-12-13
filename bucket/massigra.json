@@ -3,7 +3,7 @@
     "description": "Simple and fast image viewer",
     "license": "Freeware",
     "version": "0.45",
-    "url": "https://www.dropbox.com/s/vhd2xni16qfcder/MassiGra045.zip?dl=1",
+    "url": "https://www.dropbox.com/s/vhd2xni16qfcder/MassiGra045.zip?dl=1#/MassiGra045.7z",
     "hash": "76f28cf65e900778ae0f67d41ea324d35d0ec162624dcf50ada3e44ce831ca25",
     "bin": "MassiGra.exe",
     "shortcuts": [
@@ -26,6 +26,6 @@
         "re": "MassiGra Version (?<version>[\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://www.dropbox.com/s/vhd2xni16qfcder/MassiGra$cleanVersion.zip?dl=1"
+        "url": "https://www.dropbox.com/s/vhd2xni16qfcder/MassiGra$cleanVersion.zip?dl=1#/MassiGra$cleanVersion.7z"
     }
 }
