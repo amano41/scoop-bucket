@@ -30,9 +30,6 @@ For more detail, visit [official site](https://scoop.sh/) or [GitHub repository]
 | rapture           | screen capture tool                       |
 | registry-finder   | registry editor                           |
 | sizer             | window resize tool                        |
-| strokesplus.net   | mouse gesture tool                        |
-| sylphyhorn        | virtual desktop tool                      |
-| sylphyhorn-ex     | virtual desktop tool (fork of sylphyhorn) |
 | sylphyhorn-plus   | virtual desktop tool (fork of sylphyhorn) |
 | tomighty          | desktop timer                             |
 | trayvolume        | volume controller                         |
